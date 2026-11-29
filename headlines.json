@@ -1,15 +1,9 @@
 {
   "source": "Dimsum Daily",
   "source_url": "https://www.dimsumdaily.hk",
-  "updated": "2026-11-28T21:55:56+00:00",
+  "updated": "2026-11-29T01:24:55+00:00",
   "via": "from_google_news",
   "items": [
-    {
-      "title": "Passenger criticises traveller for placing three large suitcases on Citybus seats",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOE9Zb0xVSUg4NkE1VFlUcGtiU2xFZWpTRFd4M3ZjOFp6UlpxUmZ6cVRXSzdRbEFYakVIbXVqdTQ1Rk1WRFk2VTJOWjNtaGNnLVFFSGx2LU1EREVPQ0lHcE5MbFNwaG9rQ0dUWC1DSkpiY1RqMjVtRkFKaERMdW5lQW9qbjNrejNWX1J2TndPazhfbWhrXzQtTjNQdDh4VkplMG0wUnN5MjQ0NEREcUE?oc=5",
-      "date": "2026-11-28T16:38:14+00:00",
-      "summary": ""
-    },
     {
       "title": "Nvidia adviser Jay Puri’s wife Cenly Chen draws FBI scrutiny in Super Micro chip probe",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORFU3T2JQYVFzcEJZcjc3RUhseWZPYWZMMFpySjdPd29GR0tNLXFueUk2N3dmcno5dUNvcDE3d0x5WW4xTEt1M1ZuNU9GaWhnWmc3ZU9nenoybWlBaHQzbjh0LWhweEVOcXNRT2FIeGd1Mmh3YkQ0Y1pFVzU0dTBLYmJBbVItSnM3UEVGU3p4cWpzMHlXNzZOWHpRbzN2RkRHNk5kcmFheXhUcXVQUzZTOXRwTQ?oc=5",
@@ -41,27 +35,33 @@
       "summary": ""
     },
     {
-      "title": "Chip sellers bar Nvidia hardware sales to neoclouds renting capacity to Chinese firms￼",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb3RPZTFBWmhTc0JwSlB4X0p4WmFOYWNLV1cwaHA5aWVqZ0Naazlzb2FIcUxmWTMzVEN3YXllczF6YlBiVmdDV1RteGd3U29TdlFKX1BaWS0yd0dYZHhEem9mWlY2TWRkaU9zQWw1OElKcGdOV21hU1R3bTRiMi1ld1lXTW93SHIya0JIQWZCRGpWZHEtTDJlTTE5cmUwUjF0cHpUYzRYY1BZV3lIVE0yUDhtSHR2bEp0cGlrMzlVOA?oc=5",
-      "date": "2026-11-26T23:55:37+00:00",
-      "summary": ""
-    },
-    {
       "title": "US proposes new tariffs of up to 20% on China, the EU, and 12 other trading partners",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPenRZWmVDR2Zyb3FCUUdOaTBIU1pRbF8zdWdfQnY5RlBDMHRTZlhjWjh0TXVGWGg1RU4tVlBMTENXeTJUTE5DTEsxY2VRUnJ2ZHNnWS15QlRfYXhIeVZ2bjcyR3ZfV2tWbllaZHNYRnktbkRLMFdUSW9JdmRFRG92dlB0WWxoT1VZV3c0ajE2aHE2cVkwOE9ENDBGeHNQRWNmTFVVZ3N0VUoxOHlkTVE?oc=5",
       "date": "2026-11-25T22:25:30+00:00",
       "summary": ""
     },
     {
-      "title": "JD Vance delivers national security assurance to Nvidia board for Jensen Huang return",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXkyR0lvYy1PdVQyem1od1dZZTNEVVJkOEg0d251TjdXZ3pFOWROZ3IwZWtRTEVJclhNVWlUODRiVlJEc1JaWHJ2eXlSQnFuekRyQ082aldjSlF6UVRRTjI5OXZ0RzJBb3g1d0huaGtJOFgxaG8wLXhydFVpSHZfcERoZnhqWGtPOHk1NmVyQ29Vcl9SMGhCS3pmR3lkeGdLOWdWTTF4RDVTc1l0QksyS2R0bw?oc=5",
-      "date": "2026-11-24T10:24:32+00:00",
-      "summary": ""
-    },
-    {
       "title": "Bitcoin breaks record streak of lower daily highs",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcnYtUkRPQUluODJsanhMcVl2dkxRQWRmR2d3Ykh5WlRtZ1laSmZFeFVmRS00cDlLdFFQVGRWVjZrQ3FpODF3S29QdnZzNGQ4UFl2R2JxTTJvMUlCVGxsdGZxTEE3YVFueTJmZmQxT2xpWFJOMzQ5bzRPR0hFU3hRUjB3cw?oc=5",
       "date": "2026-11-23T23:33:37+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Nvidia got its founder back and now has the biggest key-person risk in corporate history",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT1VqdGc2R3lJekVfbkoxTkdUQmVsdnQwb0RKMGRQN1pDR3RTTklFb0ZEQXVRYWRlcFhOZ2NMRFNDUlUtT3hSaktNU01va1JvRTNJTmpJTXNLZ3VqZTNQdURJcnIyNlFnR253UU9nbGdOR0REOUdMVHdnb2d0VjdpWExPbTBVYzZkdDZWakhFODItRE5UT0ZHa0g0RnEzc0JHb1VHUXdhQWY5aGpIZUtZTHhHQU1DSTA?oc=5",
+      "date": "2026-11-23T23:24:24+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Prince Harry could lose his prince title under William’s plan, book claims",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjFva0dDWk5RbUluR3Y5Z3dmcTN1dHh5UXo0d3o5N2hSaUdUd2dCcmtod3FqTURQYmhPTmdpLVVZZ2RMREx0U05lZWp2dzR3VzRVblliZ2NhaW1hMGZDUjVla25nUGVIRGM1ZkYtMmJad1E4MWcxSUZkTDM1RHduZDFpc01vQXVXLUN1VUsxNEJhYWdaYTFLOGc0aWZTMUdnVnc?oc=5",
+      "date": "2026-11-23T20:57:56+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Alex Kwong denies sexual relationship with Chris Tam during High Court murder trial",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNWpTMHJwZjlZREMtUmQxOHpaUExqOTVoUk11N0k0NG5WRk4tZWxndUJyeF9tV3lOU1EwOERBWE83SGpzaTZpY1M4V2xoMFk3c2txTC1DczRfOE1EdDZKcjdFOU41bE1oQ2t6bWNpMEo0Tzlwam9aVW5Pazh4dFR2QkNrSzhpczFFbGpzM2hrajQ3d1JPMlRKMzN0bzFhanY1ZjhSdHZpSUtVZzFhSW44Mw?oc=5",
+      "date": "2026-11-23T12:06:44+00:00",
       "summary": ""
     }
   ]
