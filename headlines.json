@@ -1,19 +1,43 @@
 {
   "source": "Dimsum Daily",
   "source_url": "https://www.dimsumdaily.hk",
-  "updated": "2026-12-04T04:29:12+00:00",
+  "updated": "2026-12-04T07:38:56+00:00",
   "via": "from_google_news",
   "items": [
     {
       "title": "Abby Choi’s ex-husband, former father-in-law, and former brother-in-law convicted of murder",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNazR5WF9kVWNGTVgyRHVxNDBOTHJkSnJzdTlZa2JqVzBmLW5fSkk1czluVTViQkJhNDFtV09fdU0yeUVOM3haVVZULVN3OHkxOFFRRTdESUtCeDcxTWU4VTdqZ0J5dkRYVUItOU95cWM2d1N4Y1g1dG5adnIta0g3VS1mMXc3ckNKenNjNzRmZUZrMy1vRDJ1bXpxTm50TUEwNG5ZSGFiSTMwM0l4UHl2cC03b3lKcEU?oc=5",
-      "date": "2026-12-04T04:11:03+00:00",
+      "date": "2026-12-04T05:25:24+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Jury convicts Anthony Kwong and Kwong Kau unanimously 8-0 and Alex Kwong 7-1 of Abby Choi murder",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaHVJR0hvaUd2LUVRTkNVdHpiTVQ1dC1vZGZrTndmUDUwUDZoZ0ZrQ0ZxdDQ0R3Z3dE9janV2MS1kc2tpR0UyZVU1SDFnbGkwSkhKNl9DZW4yZW15MTVuc0hSMnRZTDZHRTJsUEZPUTVWTUF3emJkRndFTjNRZGl4Y2ZWRFFYQ2NRLXFFWkZ4Y2ttbkozYkp0bHVVUGFELWw0WWJPT19TZXJuYVlkM0p3QkNJZFJHN0lHNEFZTWlLakJndw?oc=5",
+      "date": "2026-12-04T05:23:05+00:00",
+      "summary": ""
+    },
+    {
+      "title": "A HK$60.6m apartment shows how 10 years of kindness hardened into murderous greed",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSmRSMWF6M1V2LW1nZzVia0JrUExmWTRQOHUzckJIUWNoQVFSZUR3TUd1SnY3QTNoQ3NtV3k5SkVfemJSY3lZNnRhdzdiTmxPOUFLcE1oS3VhYmtCbTlIQW5hc24wMXpPV3loUzhtVUtJVGdSTHhpazlqMnc2bHAzeFZTVUdYSjBhYm9wRHQwdFY0amNOa1pOWll4em9oZXBHQ0Z2VVd0cG4xN1hL?oc=5",
+      "date": "2026-12-04T05:23:04+00:00",
       "summary": ""
     },
     {
       "title": "Nvidia chief Jensen Huang says he was not in love with Alice Huang and told his wife everything",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVHU4VGVNak9ReGRfRmV4LXU0aVNVZWtQVXhBTkVIVmV0cmlmX3RjbmNIMEdEa05rYm92YzVkeXZURFd3d0ZNM1pSaHZneHNTazR3V0psMUdiLTJybUNLSVhDcGZlbGhpb00ycUVQUFBjSmNmZ1ZqVXBNS3RLSUJ2NWZlZlhkdnBkNEJJeXRCTmtIaWh3OEh5T2w0RFdkTENZUHdUVWc5VDlRaUtxZm5ZSTZoYmFQUUdHOTdGdzdBS0w?oc=5",
       "date": "2026-12-04T02:40:20+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Takeaways from Nvidia chief Jensen Huang's Senate hearing over chip smuggling, affairs, and national security",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZTlzeGJiUDFITXFNUVZaZXQxbEcwUm5Zb0Z5VWJ2MEw4VjBUUU1SaXExc2IwWGpRTGx6d1pPTWU2djhUb05ULTBhR092QXNYUmRYRDl6YXB3RzdjWWkyVnRuclF1c2tjaUNXYnNXSUtQaS1iSzI5WGZDeHZaREMxZVBfQTk2YlF0WmhmMjd2bVYwdGZxM1NWS2JFTW8wYWE0M2VpcnhjaE85bUhsY3k0VEFYSTdBdGhHS3JmOFRDOXJ6Z1MwMm53TVV0M0o0Z0k?oc=5",
+      "date": "2026-12-04T01:23:43+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Jensen Huang details JD Vance's role in Nvidia return during Senate grilling over Megaspeed, security lapses, and affairs",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSk1FTF9SR296bXppNG1sV1dVSWN5U2wwMWNZM04zeW9mc2dKWmo3RlF1MmR0SVA0TEhnekZXQ0t5RUVyR3ZleGtIQkJIcDQ1R0lJTkk4RENORW5IWTR1cjNTTDY4MnhNRmQwX3Z2c0JvYzNKNnVFNkNob3Z3Zm1BVE02c3hyR0lDanJ1cDVIdG9sbEdSVm1xa2ZiYkY4Y0VqN1lOZzRDVnR1SzZmNGZid1g1ZmtuZ1Q5aks4RXh1UmxSMUx3dkJncDVfalBlTTBXRDZvOXVxNlh5YXBpZldB?oc=5",
+      "date": "2026-12-04T00:59:53+00:00",
       "summary": ""
     },
     {
@@ -35,33 +59,9 @@
       "summary": ""
     },
     {
-      "title": "Elizabeth Warren rattles Nvidia chief Jensen Huang during heated chip export and smuggling exchange",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTnpMOTlsVVJtMVdJc2loNTdRekVmLVJoREVhaV96VHk5dWg4WnZqVlJ6RFMyTW16OGs1Zk1UOTBGa3Zub0dTTUItUEtEZWtDcmRYZXJjLWJPSFNXLTREVlM3VjYwanBqU1lhWTZMT0JIY3pTc1R4VG5MU3JhbjhQa2tESmlvWjlSRkwwS1VhbXFyZUJUQTN2aFRDdjNXNEc4eHNqTzFhN1QtdDNydnRtS0J2ZVVCcGF2Q1ctc1FSWnpQdjdLZ0xyVzdXdXlaamp0bnc?oc=5",
-      "date": "2026-12-03T23:15:28+00:00",
-      "summary": ""
-    },
-    {
       "title": "Spanish city of San Sebastián withdraws bid to host 2030 FIFA World Cup matches￼",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcVJGQWtDWHZEejhRN0JqanlTenNNb1FfRDJyeXBkSlBNLWo1QzJ5bFQ5cUZxdkwzQzM1YzRzVXhXaE5WQktaWndQLVdTczBSOFFndTh1aHZRZ3FNckFMOWQ1dDZwY0dYZnF1ZjByMkNhUE96M2p2b1BGTDQ5VXJodG5tRlFiS2lya3JYcFdFcGVDMWRuZGlWNFVhME9IUjdkOUptdFJKcGJtM0l3eVVYdnE4R1ZZRXM?oc=5",
       "date": "2026-12-03T23:10:59+00:00",
-      "summary": ""
-    },
-    {
-      "title": "US President Trump urges swift congressional investigation into Nvidia while attacking Democratic critics",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVJKS0ZidkxxM1JWaFV6dnBSUmVlTTJDc2RaS3FMcVFpUk5YYUlFdHl6cXl5cnF1OENqS2Y5YTZITXRWMDN0aWdOeXBjd1pBUWVFalh4RFc4STdQVWV1SGVId1FFR3VNN2pDSnh4b2syUWNNNzd3QkFna2xORzZJaHJTZU0tVWNEMktfQmt5SF93OUo0Y1Myb0FJRGs1U3I3bkhnUzNhcUt2bk9sdW1NOXA0b0l5M2I1NnFwQldIUllMZHQ1RVAzbFVEVm1hOVEzSnNUTS1ZVkZGZw?oc=5",
-      "date": "2026-12-03T23:10:16+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Türkiye’s annual inflation ticks up to 30.08% in November",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWjNWUnVyY1RiN2p2c0hKRC1pMlVEdkYxOUdsQUE0eUotdTZncHh4a1RBRkRaUDVlbWVXT3VrTUd3Zm9UUE9VYVpUTUF4ZDZjSEpraTkyNU1lOENKNjJvaU1YQk0wVXJfZ3psUktPS1ljam4xaEV3N25NOGdRZTNLRVJXcE82c3RicFZJ?oc=5",
-      "date": "2026-12-03T23:06:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Jensen Huang details JD Vance's role in Nvidia return during Senate grilling over Megaspeed, security lapses, and affairs",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSk1FTF9SR296bXppNG1sV1dVSWN5U2wwMWNZM04zeW9mc2dKWmo3RlF1MmR0SVA0TEhnekZXQ0t5RUVyR3ZleGtIQkJIcDQ1R0lJTkk4RENORW5IWTR1cjNTTDY4MnhNRmQwX3Z2c0JvYzNKNnVFNkNob3Z3Zm1BVE02c3hyR0lDanJ1cDVIdG9sbEdSVm1xa2ZiYkY4Y0VqN1lOZzRDVnR1SzZmNGZid1g1ZmtuZ1Q5aks4RXh1UmxSMUx3dkJncDVfalBlTTBXRDZvOXVxNlh5YXBpZldB?oc=5",
-      "date": "2026-12-03T23:05:55+00:00",
       "summary": ""
     }
   ]
