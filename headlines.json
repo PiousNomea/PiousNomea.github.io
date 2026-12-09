@@ -1,13 +1,19 @@
 {
   "source": "Dimsum Daily",
   "source_url": "https://www.dimsumdaily.hk",
-  "updated": "2026-12-09T13:53:56+00:00",
+  "updated": "2026-12-09T16:54:15+00:00",
   "via": "from_google_news",
   "items": [
     {
       "title": "Turnitin data breach affects over 16,000 users across at least five Hong Kong tertiary institutions",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT0Z6UkUyQVpJSU8wLWZ1c1I3WXBMcXVqSXJsQjYzVUM5b1lLNDByZDN3aTlrQUpib1hWR25jQjNmendfZjNvRzNXTTZuLVRHTU5vUWRFX2JZbGJGS3lPMHFEUm5SQ0pJSmN6MzViempEMkZZc1dVYkp3ang4eHpfREVzYlVWdko2bHFXTHZvVE0tYmhiM3VJX0NHQVl1WGlKeERKd3M4ZUFCcDgzYkZUNE5UNFV0WExYUTU0bzdxUGREZmoy?oc=5",
       "date": "2026-12-09T13:00:33+00:00",
+      "summary": ""
+    },
+    {
+      "title": "US SEC charges 17, including eight from Hong Kong, over pump-and-dump stock scams",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT25SRnhZZUtDaHJjM0xlRWExR2x2SHY0UEotYlNid1Z1NFdjSUtlai1BZThlNmN1UnlFZFdzemlrdmRPMmxubTBCSTAxUm5GWG1NR0FoQjNlZ0F4Q29YWl8yclFjRk9oRm8tVEZFMHJnanlLb3R0eFVnUWRPRWNRTTcyVHN3RkVEdFJJOHM5VGNsWWRyakdwLXpDbG1LT1lkNUNxd3RzcW1GTVE?oc=5",
+      "date": "2026-12-09T11:34:25+00:00",
       "summary": ""
     },
     {
@@ -23,9 +29,21 @@
       "summary": ""
     },
     {
+      "title": "Senior Citizen Home Safety Association reports data breach affecting 40,000 EasyHome Services accounts",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjJxNk43bnUyQlBRZXVUMXRaZ3ZHcVN4U1BpRGpiV2JfU0hLaVg2ejMxaEk0RDZfekpUR3lCU0JWTlU0WFFxcTc0Y3RXNEl1VmxmY1BaeGJNNVZXVUU2SmU5N2J4VEtDR3VMcGRJU2U2QzhybzdBVzVLdnR6RmVLamRlSEp5bFVhNXd5Mk5FMkdHdTB4cWluX3NlMlUxb2wwSzE1TjhDRjB5RFdNNUlXSjBnQ25mZ182NW1hYzdYV1BYTGowNVllUg?oc=5",
+      "date": "2026-12-08T19:09:30+00:00",
+      "summary": ""
+    },
+    {
       "title": "Robert Downey Jr. appears to skip greeting Simu Liu at Avengers: Doomsday event in London",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdS1CVklISWNpSUpuMHlqeXQxZy1qSVAxU1V2aE9MUk9NaVJMSHVxODM3aXZYajdKRXQ3eTZhcHlmSGR0ZDZOVVZnS3JENGlrcmJrbEp2bVpwM25NOHZZRktyNUZ4RDZCdDMzb1Vva0tSOFNRNmlDRUVEeEcwMmU0Q2lsU1NDRVhGVVdleU82WWIzSU1pNXhodkRwcmx3UGhBa0FCV2c0ZUZPV0xvR1JXZEl1S25zdw?oc=5",
       "date": "2026-12-08T18:30:13+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Chinese neuroscientist Qiu Zilong sacked and barred for five years after six-year-old girl dies in Shanghai gene-editing trial",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObWR2VG9XOXNRQ1NydzM0dG51WWtfdC1pcHY1V0RObldrSEU3SEl3d1ZMOVZmdU1KamUwNUhEVFdGQWJTcDR0M3VjdzI0ci1SdHZ2alJjdGo1QVJwd083cFJCcS1PRWZ4dm1oQjBjQWRSdmFOUHo2X1B4V08taTlkZVJTdUVTa29mekFOeGhicGQ2Z1ZzSGt5NzRkZ2s5QkpCZGVTZURRMHdUY1FXZ0o3enVseDlwVnZELW0wRXVURWFVRzFpV0s0TEFfRE82amFhMThGMXQzYjBYU1FVTm1aZkxrOTloeDNROEE?oc=5",
+      "date": "2026-12-07T11:08:49+00:00",
       "summary": ""
     },
     {
@@ -44,24 +62,6 @@
       "title": "Jensen Huang's discoloured fingernails become unexpected talking point at US Senate hearing",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcHNkSG41cHdIU29rZS1oZ1lfUk0zd0ZWVUNFTm5weUdTZGE5X1l3NkpiZXJkYUtuLUd0ZE5jV1Q2RzRhMEZPblNIa1pEamtfT29fVFpWSnBuOW9MbG1DeTV4WndIMGFtRnZ6cHR1dWZ5ZHg0bDlHcVMycVN6RW9BWVQ3TEgtWURzNVhrNjlSLTNSclN6NHo2RHNibWRkUWxONXkyMUtTTDBkX2lIbjlUSmcycEp2aXRhdEE?oc=5",
       "date": "2026-12-06T10:01:23+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Retired police chief Alan Chung reveals 48-hour race to solve Abby Choi murder as 42-minute fatal route is mapped",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSjcxemNNX01ya1VCVWlhb2JnQkdvYzBTLXd3UF9LZ19XMm94alVKLVRFWUw2MG5ScG5jRWwwZzZ3OVpLRWZDbVh6Z2JCZVd3dlNjU3pncWdJQnMzSS1hMElBZTExN1hjVzJlQ2xfM0RJeDdiME9oMnVyQU1aalFyOFVBd0p6Sm1RQUtsY01vVjY0YkdaNm0wcUhQbHQ1TFFMU2RHVFZ4Y0JfbW1SX3lnMWpWb1kydmNadXg5SXJYX3ZGQ2hKUU1zRUhmT19wbEdtbExlLWtZYng?oc=5",
-      "date": "2026-12-05T11:14:48+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Dow drops nearly 400 points and Nasdaq loses over 2% as Nvidia leads artificial intelligence sell-off",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnNWZlN5U3htUzYxamFSTDlRaUduanUwbTkyOGdpM3Y5RGlFM01vM1NDb2lIWGtCS0pUV1hzR0ctekFDMHM1dmhrZEw3TXE1NVZEdlBNQ1BPUk12YnRZUmNJcWE3Qzk3VWlVVGhhV1dHYnJNTUZKaG5Cb1BqNk83eEhnaFV4UnhDOGFRSEZkbEk0RGZ0a25ZMWZpdHJ4bTBWbDgzZ2lDb3hKcDlyeGxFdjVpTmh5WHhSSDBBRzdfMHpOSnE3bDR3?oc=5",
-      "date": "2026-12-05T10:42:58+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Judge expresses condolences to Abby Choi’s family after life sentences",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSllzbDR6WGtJaUc5d0FDTUpDRUVHSG1nSlBvX3lEb0Y4Qlc2bVk3czRUUUx4WmZvcnFlQVRIQ2Vhc2xLaTRNX0p6Tlh4NWMtWDBJZXJscUNhbUdjYmw5U3dHVG9kUjJTTXNWem9JQzhnNmJSc2lfc21ObDJCLVU2YkgwM2M2ZTMzUTdZRTJETUJMNTNWU3VDSjVYc2xPQQ?oc=5",
-      "date": "2026-12-04T20:11:08+00:00",
       "summary": ""
     }
   ]
