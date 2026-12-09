@@ -1,9 +1,15 @@
 {
   "source": "Dimsum Daily",
   "source_url": "https://www.dimsumdaily.hk",
-  "updated": "2026-12-09T04:43:32+00:00",
+  "updated": "2026-12-09T08:00:50+00:00",
   "via": "from_google_news",
   "items": [
+    {
+      "title": "US SEC charges 17, including eight from Hong Kong, over pump-and-dump stock scams",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT25SRnhZZUtDaHJjM0xlRWExR2x2SHY0UEotYlNid1Z1NFdjSUtlai1BZThlNmN1UnlFZFdzemlrdmRPMmxubTBCSTAxUm5GWG1NR0FoQjNlZ0F4Q29YWl8yclFjRk9oRm8tVEZFMHJnanlLb3R0eFVnUWRPRWNRTTcyVHN3RkVEdFJJOHM5VGNsWWRyakdwLXpDbG1LT1lkNUNxd3RzcW1GTVE?oc=5",
+      "date": "2026-12-09T05:51:47+00:00",
+      "summary": ""
+    },
     {
       "title": "Market Misconduct Tribunal bans Sir Dickson Poon from listed company management and trading for 3 years in HK",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUTg5NWZYZXp1aU9IclJhNVVnQ0xpeUZlNDFYb2xOSjdEWG9YQnB1NEo4R1Y1QXhsUHp3d2Y1V204amRMdUl2d3p2dzBKTlByY0JuQmNDRXRJWG9tQ0x3S0FBR25SSnAwUklZbEpkZzRMOFlkc0tJZGVKVjZXblNuRlB3MTFaMU5ONnUyVkpVOXlxS0d0QWp3Z0wxaE45bzEzamtWQjBxRC1IeThsV29yTVNoRTU3bjNmWC1ITTlHUEFTS1QzbkVidDFRNXhHdU5VTHZj?oc=5",
@@ -11,9 +17,21 @@
       "summary": ""
     },
     {
+      "title": "Senior Citizen Home Safety Association reports data breach affecting 40,000 EasyHome Services accounts",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjJxNk43bnUyQlBRZXVUMXRaZ3ZHcVN4U1BpRGpiV2JfU0hLaVg2ejMxaEk0RDZfekpUR3lCU0JWTlU0WFFxcTc0Y3RXNEl1VmxmY1BaeGJNNVZXVUU2SmU5N2J4VEtDR3VMcGRJU2U2QzhybzdBVzVLdnR6RmVLamRlSEp5bFVhNXd5Mk5FMkdHdTB4cWluX3NlMlUxb2wwSzE1TjhDRjB5RFdNNUlXSjBnQ25mZ182NW1hYzdYV1BYTGowNVllUg?oc=5",
+      "date": "2026-12-08T19:09:30+00:00",
+      "summary": ""
+    },
+    {
       "title": "16-year-old Mainland boy rescued from first-floor canopy after falling at 48 Bonham Strand East in Sheung Wan",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUWZYVmpZRmFjSGluR3JJWkZheEJxMDc5NlVQVVJvcnR4SUdveDBGcG85blRtaXBmaVFBOG5aV3Y3M2RCdmFCaWFmaXlmd3hYMHQwTWVrRGhCQmlOVG1hWXh4QUtjalc3R2ctOVVGSTM4OThNRkVaTUY3Q0JnTEdHZEowUUxpd1NQTktfQTJ3bkt6MjdVeDVYYnlMS3JvVzVFb1dHekxtOU1BQzRyV3pja1RTc1ZYbDVEOXV5WVBYTHptMWowY2VicWVJU3FXYTlJazQw?oc=5",
       "date": "2026-12-08T10:53:17+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Chinese neuroscientist Qiu Zilong sacked and barred for five years after six-year-old girl dies in Shanghai gene-editing trial",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObWR2VG9XOXNRQ1NydzM0dG51WWtfdC1pcHY1V0RObldrSEU3SEl3d1ZMOVZmdU1KamUwNUhEVFdGQWJTcDR0M3VjdzI0ci1SdHZ2alJjdGo1QVJwd083cFJCcS1PRWZ4dm1oQjBjQWRSdmFOUHo2X1B4V08taTlkZVJTdUVTa29mekFOeGhicGQ2Z1ZzSGt5NzRkZ2s5QkpCZGVTZURRMHdUY1FXZ0o3enVseDlwVnZELW0wRXVURWFVRzFpV0s0TEFfRE82amFhMThGMXQzYjBYU1FVTm1aZkxrOTloeDNROEE?oc=5",
+      "date": "2026-12-07T11:08:49+00:00",
       "summary": ""
     },
     {
@@ -44,24 +62,6 @@
       "title": "Dow drops nearly 400 points and Nasdaq loses over 2% as Nvidia leads artificial intelligence sell-off",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnNWZlN5U3htUzYxamFSTDlRaUduanUwbTkyOGdpM3Y5RGlFM01vM1NDb2lIWGtCS0pUV1hzR0ctekFDMHM1dmhrZEw3TXE1NVZEdlBNQ1BPUk12YnRZUmNJcWE3Qzk3VWlVVGhhV1dHYnJNTUZKaG5Cb1BqNk83eEhnaFV4UnhDOGFRSEZkbEk0RGZ0a25ZMWZpdHJ4bTBWbDgzZ2lDb3hKcDlyeGxFdjVpTmh5WHhSSDBBRzdfMHpOSnE3bDR3?oc=5",
       "date": "2026-12-05T10:42:58+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Hong Kong Institute of Certified Public Accountants hit by cyberattack exposing 110,000 members' data",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORTJfQVBHWkJBbTFVRzQ0RmJYZmJzZFBod0VoeUh3LUxGMFFQMmstcklObnprSVNsaFZCU0RRc0pHeXJQelk4UzdjYndlMUNMYUpMTU51M092OXg0YmtmaHRDUFk2NmdZU0MwZFhKdHZqTmRIYk9QS2xVSzJKbmVEREZNZHhMaVlQdGRRLVBaeTVWSmdwT3BCWm5ubzhXN1M0MDNVdTBkUTB3Q0ZEVWJ6TFZBQ1drSmhLNzREcW9FZjhBVkt0MUE?oc=5",
-      "date": "2026-12-05T01:59:22+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Judge expresses condolences to Abby Choi’s family after life sentences",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSllzbDR6WGtJaUc5d0FDTUpDRUVHSG1nSlBvX3lEb0Y4Qlc2bVk3czRUUUx4WmZvcnFlQVRIQ2Vhc2xLaTRNX0p6Tlh4NWMtWDBJZXJscUNhbUdjYmw5U3dHVG9kUjJTTXNWem9JQzhnNmJSc2lfc21ObDJCLVU2YkgwM2M2ZTMzUTdZRTJETUJMNTNWU3VDSjVYc2xPQQ?oc=5",
-      "date": "2026-12-04T20:11:08+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Jury convicts Anthony Kwong and Kwong Kau unanimously 8-0 and Alex Kwong 7-1 of Abby Choi murder",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaHVJR0hvaUd2LUVRTkNVdHpiTVQ1dC1vZGZrTndmUDUwUDZoZ0ZrQ0ZxdDQ0R3Z3dE9janV2MS1kc2tpR0UyZVU1SDFnbGkwSkhKNl9DZW4yZW15MTVuc0hSMnRZTDZHRTJsUEZPUTVWTUF3emJkRndFTjNRZGl4Y2ZWRFFYQ2NRLXFFWkZ4Y2ttbkozYkp0bHVVUGFELWw0WWJPT19TZXJuYVlkM0p3QkNJZFJHN0lHNEFZTWlLakJndw?oc=5",
-      "date": "2026-12-04T13:14:06+00:00",
       "summary": ""
     }
   ]
