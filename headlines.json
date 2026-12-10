@@ -1,7 +1,7 @@
 {
   "source": "Dimsum Daily",
   "source_url": "https://www.dimsumdaily.hk",
-  "updated": "2026-12-10T16:48:30+00:00",
+  "updated": "2026-12-10T19:41:27+00:00",
   "via": "from_google_news",
   "items": [
     {
@@ -17,21 +17,9 @@
       "summary": ""
     },
     {
-      "title": "Dow gains over 300 points to end three-day losing streak as technology shares rebound in New York",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcHRLYm45M2gzM284U1ktZmpJUUV3UFh1U21vMkZ6Wm1zdVRWQ29CWGdEcnlxdGgtVW1pcXpxLXZ6WWk2eFJEbUVIbEdDNE1sQmhqWl9tMkYyZW9Ia2c1U2ZEX3hQRXlmTlhMOHZNcUU0Y2ttelU1Qm5NNC1aNnFheVJpeW1ZOUlSVzlXSUtvNGRYdWQtYWFPWFJ0VGNpaXVlSlFFNmt5Q3pLZGJ1aWdGc0ZLQ3VIV1V5RkctWFBCa0pxRFk?oc=5",
-      "date": "2026-12-10T00:08:13+00:00",
-      "summary": ""
-    },
-    {
       "title": "Azealia Banks faces fierce criticism over baseless claims about slain Chinese chef in New York",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWd1V3Voejl0QzZoSnFZbXJsb0dlNHJjUGF6bmVGZHptbGRZRUY1V202elo3eTNUampNNzJYMURxdHlwMk1KNEZHbkhrTDN4TllpLTdWWWVCeVB4dUxOOU1qRnBwTWQ4WE1hTmZTVmxvVmhMbGY4RVVIWGhLYS1ack5CckJ3UE9rbF80UmJMbjB3V1UyazczbWJHY3VGTzhkY19hTWV3YlhLTFZFVmg1VTRzRUdmYkN3MU9jczBZVQ?oc=5",
       "date": "2026-12-09T21:27:16+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Turnitin data breach affects over 16,000 users across at least five Hong Kong tertiary institutions",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT0Z6UkUyQVpJSU8wLWZ1c1I3WXBMcXVqSXJsQjYzVUM5b1lLNDByZDN3aTlrQUpib1hWR25jQjNmendfZjNvRzNXTTZuLVRHTU5vUWRFX2JZbGJGS3lPMHFEUm5SQ0pJSmN6MzViempEMkZZc1dVYkp3ang4eHpfREVzYlVWdko2bHFXTHZvVE0tYmhiM3VJX0NHQVl1WGlKeERKd3M4ZUFCcDgzYkZUNE5UNFV0WExYUTU0bzdxUGREZmoy?oc=5",
-      "date": "2026-12-09T20:55:54+00:00",
       "summary": ""
     },
     {
@@ -59,9 +47,21 @@
       "summary": ""
     },
     {
-      "title": "Senior Citizen Home Safety Association reports data breach affecting 40,000 EasyHome Services accounts",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdjJxNk43bnUyQlBRZXVUMXRaZ3ZHcVN4U1BpRGpiV2JfU0hLaVg2ejMxaEk0RDZfekpUR3lCU0JWTlU0WFFxcTc0Y3RXNEl1VmxmY1BaeGJNNVZXVUU2SmU5N2J4VEtDR3VMcGRJU2U2QzhybzdBVzVLdnR6RmVLamRlSEp5bFVhNXd5Mk5FMkdHdTB4cWluX3NlMlUxb2wwSzE1TjhDRjB5RFdNNUlXSjBnQ25mZ182NW1hYzdYV1BYTGowNVllUg?oc=5",
-      "date": "2026-12-08T19:09:30+00:00",
+      "title": "17-year-old indicted on murder charge in killing of Chinese chef Liang Jie Cai in Brooklyn",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ0pndTBaZjZNU0kyamhBX2otVEVOU21lMUMwUWprc3hzV1JHemlaTy1obTdkS0pnRklpNGlyT3JzR29Cbmx6Q2x0M0ZuamFfUkJ0M1ZPQWQ5bDBJSDN4QnJlNS1ual8yR3Rwem5vWU9JS29EU3E3Z2dXQjZMUElrLUtGUWkxRkFiNzg4SENkeGp0MnpMYVlpZGYzeGJnSVJ6T3FOOXNiTFdncUxoV2U5bUJzeEQzeURfalE?oc=5",
+      "date": "2026-12-08T13:32:32+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Trump rages that 13-year-old charged in Chinese chef Brooklyn subway beating should pay bigger price",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUTNCRGRTNnZ3Q0VYdWI2bkFTeEJRQTBIYThyakNPYTJ2bTFpZjYxUWdDTi1ZUUJOemFJby1vRUhBZTN5NGptYUpWbHhQaFhuMXNwX3BWUW8xdTJlRGp0bm1rQXYtdWpyYmpoRkFEYnFucWtmazg1bFYzbGYtbTEwX2F6MG1fNlg5VGtIZ2lzSUJ4aXE3bzFtbEhCUXlIYkJFTjlxa3I2VkFIb2szS3JkdE5IX1BZSDhhVG5hZFJsVGJMeHctMUxv?oc=5",
+      "date": "2026-12-08T11:05:20+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Crowdfunding for slain New York subway chef Jie Cai Liang tops US$4.63m as family receives visas",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQjktMk1zYWtBdEgwMTA4a2Qxb0g3OXlGRmlaWFdXeVQ0WHFpaEMyRTFibGRxUlZnSkZ6WlltQ0k1Z284cEtFV2JMU0JyZ1hVcHNseHdNSml2aHU2cjY5aFlOSU9xcEN3cDNVVlNiZGY1aDVtSWl6aEg5R2lrRVBqZU12WUt5M29KNU5lMUFubm94YS13MExseDdQUWJNbGxFWHppWThOR3dzbDJ6RE03U3VReTRTV2lyYWc2cmZmQUY?oc=5",
+      "date": "2026-12-07T22:18:05+00:00",
       "summary": ""
     }
   ]
