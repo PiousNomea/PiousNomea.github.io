@@ -1,19 +1,19 @@
 {
   "source": "Dimsum Daily",
   "source_url": "https://www.dimsumdaily.hk",
-  "updated": "2026-12-09T22:24:38+00:00",
+  "updated": "2026-12-10T01:53:33+00:00",
   "via": "from_google_news",
   "items": [
+    {
+      "title": "Turnitin data breach affects over 16,000 users across at least five Hong Kong tertiary institutions",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT0Z6UkUyQVpJSU8wLWZ1c1I3WXBMcXVqSXJsQjYzVUM5b1lLNDByZDN3aTlrQUpib1hWR25jQjNmendfZjNvRzNXTTZuLVRHTU5vUWRFX2JZbGJGS3lPMHFEUm5SQ0pJSmN6MzViempEMkZZc1dVYkp3ang4eHpfREVzYlVWdko2bHFXTHZvVE0tYmhiM3VJX0NHQVl1WGlKeERKd3M4ZUFCcDgzYkZUNE5UNFV0WExYUTU0bzdxUGREZmoy?oc=5",
+      "date": "2026-12-09T20:55:54+00:00",
+      "summary": ""
+    },
     {
       "title": "US SEC charges 17, including eight from Hong Kong, over pump-and-dump stock scams",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT25SRnhZZUtDaHJjM0xlRWExR2x2SHY0UEotYlNid1Z1NFdjSUtlai1BZThlNmN1UnlFZFdzemlrdmRPMmxubTBCSTAxUm5GWG1NR0FoQjNlZ0F4Q29YWl8yclFjRk9oRm8tVEZFMHJnanlLb3R0eFVnUWRPRWNRTTcyVHN3RkVEdFJJOHM5VGNsWWRyakdwLXpDbG1LT1lkNUNxd3RzcW1GTVE?oc=5",
       "date": "2026-12-09T13:33:19+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Turnitin data breach affects over 16,000 users across at least five Hong Kong tertiary institutions",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT0Z6UkUyQVpJSU8wLWZ1c1I3WXBMcXVqSXJsQjYzVUM5b1lLNDByZDN3aTlrQUpib1hWR25jQjNmendfZjNvRzNXTTZuLVRHTU5vUWRFX2JZbGJGS3lPMHFEUm5SQ0pJSmN6MzViempEMkZZc1dVYkp3ang4eHpfREVzYlVWdko2bHFXTHZvVE0tYmhiM3VJX0NHQVl1WGlKeERKd3M4ZUFCcDgzYkZUNE5UNFV0WExYUTU0bzdxUGREZmoy?oc=5",
-      "date": "2026-12-09T13:00:33+00:00",
       "summary": ""
     },
     {
@@ -41,6 +41,12 @@
       "summary": ""
     },
     {
+      "title": "17-year-old indicted on murder charge in killing of Chinese chef Liang Jie Cai in Brooklyn",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ0pndTBaZjZNU0kyamhBX2otVEVOU21lMUMwUWprc3hzV1JHemlaTy1obTdkS0pnRklpNGlyT3JzR29Cbmx6Q2x0M0ZuamFfUkJ0M1ZPQWQ5bDBJSDN4QnJlNS1ual8yR3Rwem5vWU9JS29EU3E3Z2dXQjZMUElrLUtGUWkxRkFiNzg4SENkeGp0MnpMYVlpZGYzeGJnSVJ6T3FOOXNiTFdncUxoV2U5bUJzeEQzeURfalE?oc=5",
+      "date": "2026-12-08T13:32:32+00:00",
+      "summary": ""
+    },
+    {
       "title": "Chinese neuroscientist Qiu Zilong sacked and barred for five years after six-year-old girl dies in Shanghai gene-editing trial",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObWR2VG9XOXNRQ1NydzM0dG51WWtfdC1pcHY1V0RObldrSEU3SEl3d1ZMOVZmdU1KamUwNUhEVFdGQWJTcDR0M3VjdzI0ci1SdHZ2alJjdGo1QVJwd083cFJCcS1PRWZ4dm1oQjBjQWRSdmFOUHo2X1B4V08taTlkZVJTdUVTa29mekFOeGhicGQ2Z1ZzSGt5NzRkZ2s5QkpCZGVTZURRMHdUY1FXZ0o3enVseDlwVnZELW0wRXVURWFVRzFpV0s0TEFfRE82amFhMThGMXQzYjBYU1FVTm1aZkxrOTloeDNROEE?oc=5",
       "date": "2026-12-07T11:08:49+00:00",
@@ -56,12 +62,6 @@
       "title": "How to protect your credit card from ATM skimming and what to do if you suspect fraud￼",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTXhEaXdCcURQNHl5Mk96R3NEUm5yb0RSUXpIdy1jbF83bldNTlFiWTlWaWlqRlczOU9MWWhxdWdXbDk3WC1PaGZZdExBOGNmNDdNVUVpQ0hSYm5ycGNzbWQtV0VVUjJCMEJueDVqZ1M2LXVIMUJqYjVscTRwNlZsamV2NWd2NXc2VGhlMTQ2YVZFRF9nS1ZUOGllUzlEM1NyOXIwMV9ycHRfWlBUaWJpRzNmdk81WjZPMjBab1NDOA?oc=5",
       "date": "2026-12-07T00:48:19+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Contrasting pasts of Kwong brothers Anthony Kwong and Alex Kwong revealed after Abby Choi murder trial",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRUdDRXhhQ0pQVmJIOFNkMmV2c2FZZlNxQmZZamtiVmlGcHpuSXNHbjN2LXQ3ZHNJeXI1Y183Qjhydi1nTXBEZC1aTzRLVl81eV9XSzNkMlBEUFZBUWNtOTd5UXgtSEtmNDVtLTlCaUhjbERqX3QxSXFBYnpDX2QxbTBfdWw1LXRwdkMtOWkxZHB4S3BiODA1cEFHU0MxaEhVV190eUVpaVN6NENadFdzN0VoM181NzZqTnFtSE1JalNmczd1SjJOR3dxcDhYbktzXzlXWUhn?oc=5",
-      "date": "2026-12-06T16:52:18+00:00",
       "summary": ""
     }
   ]
