@@ -1,9 +1,39 @@
 {
   "source": "Dimsum Daily",
   "source_url": "https://www.dimsumdaily.hk",
-  "updated": "2026-12-15T13:53:51+00:00",
+  "updated": "2026-12-15T16:49:33+00:00",
   "via": "from_google_news",
   "items": [
+    {
+      "title": "Police bust family-run etomidate lab in Tai Po, arresting four relatives including 15-year-old boy",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOamZSM21qVTdacUg1MlhZTFhZRThyS0hITTY2X3Q1b282RkcwVjRrRG5vc1pnU2Y1MEY3cjFJUFVpTkU4NldxcEtJeWxEQzFqVkUtclFfUEJuQkpoSjJPVTBWb2RQRVA5R1pac0F3MGJfUkNTWU9OUkk5aERuR3BnWUxuVXBHT3pVYk5ocFRQWS1fSlBhNkJOb0IxQUJJeWNIcWhudGhNNDhMME5FRV9qX2xZZWMxS3BqZ0FZRFNyLTBITGs?oc=5",
+      "date": "2026-12-15T16:08:21+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Relatives of suspect Naizaya Gaddist flash middle fingers outside Brooklyn Supreme Court during Jacky Liang murder hearing",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYTBsd05yWUM2S2xRUXcwbnRRTmczazlIeTQxbHZiSk5QSlNhanNIdkNXdW5CSlBmX1hfTXhTMDFkaV93UDhQNGhZdkN4Z3huQjFlUTcxN3lFMzZRMGRuN3ZGd1doM1NWcDVoaHJYZTdFcmt3MTJyRDl6R2hxMElSakswdV9RbUxLUUtlRGdiVFFsek1iTE5GVmtuRUg3c1UtRGxaM015a1AtMVhhQjFqTHo0SXZtQ3lPZm5LYzVuVVlwQWk0MkQ3NTlHYkI3VzhIUzlfUzJpZjJVWWpDTkFzZHFQRWk?oc=5",
+      "date": "2026-12-15T16:05:56+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Three injured in plane collision on taxiway at New York's John F. Kennedy International Airport",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbmZOY2txMFREMnVEM29GS0NIVGhxSlJycEM2M3MtOGhLWTBkX1ZQU0JkWWhXNkhoMXRnZlVyUVJKN3ZaYV9lX2dQeWpCV2pMeGRISXJpNExZbGdManhwSF9KaTdGeDVxU3EwS0FzVTBHbEJEbE9GQ0tndDBERUc0ZXY2UVlMSWNSVTIwYWNrLWZZekI4dFJiVUVfcVBsSEpTWllqQ3VIcE9WcElMX1ZyeXNnei1TbzN1enQ5M253?oc=5",
+      "date": "2026-12-15T16:05:56+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Trump and Xi Jinping hold talks and dinner at G20 Miami summit as trade truce nears expiry",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRlhyS1NXUFkzcU1nNWsySVZPNVpsSlVKSGJHX2RveDdkbElmcG9ZTVpMT0o2ZmpqSFNUVEpGLU9xSGxuUHFOWktLTllESWdVYVhwT1gySVl2M25yUmRQZ3RmZFdvUVpoM09FMEFCY0tiLWlIY3RiaElKQ2t6YThQSl9HYmlQR2RteWlVMVBWZmVPYVU3V1F1bVJSU0RuSGI0SUpDNENQcDNEOXBmWF9SQ3NJX1QyRTJFOWc?oc=5",
+      "date": "2026-12-15T15:45:48+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Frontier AI models abandon cyberattacks to play Tetris and NetHack in security experiment",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ1FZcmp1ZW1icWJuWktRY0Q3MnFITXlaUno4SEV6ejdXZzNNcW1oR19DWXhiMmwxeXVOMzNKTVU3YWNmNF9YMjAwWnNFdkJSd3lob0hYVjZNWXY5RE1SY1FsZnEzdTY3S3FHeW80b1BGQWtxLXpJRXg4NDRHUl84bmNRdFZ3d0FkRDNkbmhaZGJkTllaOVpLcWdpRTNha05obnRlUmxaS2JaUHNVTFlOWGhiWnU1dEt0?oc=5",
+      "date": "2026-12-15T13:12:14+00:00",
+      "summary": ""
+    },
     {
       "title": "Former TVB actress Brianna Chan's wealthy husband spotted meeting Filipino woman at Fullerton Ocean Park Hotel HK",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMnA4VU9Fa1g2RnI5STFYWVRHSnBLRDQ4amJhN1NpcmRKSl90ZFBzZ0dpSUFVMG41OEt6UWMzLUkydDVSUEpqRHptZXgtYnk3VnhpWmRwSmJUOWtNTkJGVU9MVF9mRlhpeU02QUZTT0NRLWZzV3k5MDR0VkxDbC1kN3RkTEt1bmF1U3F0UVV2Xzl0ME1VN29mMXVkbE9wVXJXRXIzb2UyckZlenNGcjRRVXFDY2Q2TnBWb1hFdkZhZ1NnUVVxOU9RZ2gyR1B6OWxZc1R2aTFOcjV3OTFyQkdxZl80QQ?oc=5",
@@ -11,57 +41,27 @@
       "summary": ""
     },
     {
-      "title": "IT expert outlines five safeguards after Meta AI agent Muse triggers unauthorised replies and repeated password prompts",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOFhEQWtwTHJJRXYtTnRoT0pLYVBvUlhzc3plRTdhek1LTHpwTTBjSW4yd3RrenFoa1dmZGRaUklWQVZtLXdlakYtTHFjck9PZUlfYWtNZkllZ29KSFdIWkRuVGxaZzFqdFBFTUxHRUthV3pGVVdBekZlUk5sM1dOUnc4RmVROXNQQkNYRzBBQnhSZ0hHenhPT3MwRWhBa3JNdWtZeXlWZDJFdTBySm5lcHdnTVN1b2sxRDdyR1FaUS1Jdnp3dTVEVkk4TWxSVk5ma0lyRHpwQktDVXdGLU5SLQ?oc=5",
-      "date": "2026-12-14T22:20:27+00:00",
+      "title": "Judgment reveals gap between Alex Kwong's 300,000 yuan income boasts and legal aid claims",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONExVbEJ2V09iUWJuZUZQOTFZM281Y0NaY0JQRlJETGtiM2JsSDV2LUFYUHVSRkE2M3M4YnlySURVYzQ1LTFLUnlDOTcwUzZYZjFqRFNrVFVxcVdkdmNUMENPbkN3SXhkWnpwQUxSOTdHTTZZazdFSjNwSFlwNmFpNjd3UERkc3VVVF9RVUlDMW1faUdWclZzQk11c1ZZenAzaWl6WlJvcHV4bjg4Wk9CZWxjUHdVQQ?oc=5",
+      "date": "2026-12-15T13:00:54+00:00",
       "summary": ""
     },
     {
-      "title": "Meta apologises as WhatsApp, Instagram, Facebook, Messenger, and Muse recover after two-hour outage",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc3JEUTUyUkRtbWhnVmI5MkhjS3d6S0lWZmtvVTFVMmY5bnNjN21GMmpIMFRNa2N2QXM1VXlGUkRObjRFVFVqUDQ3MjdzZVpYV3RrOEc0WlJxWExOTnhGWEVYeXlpQkVaenRJNGpHdV9WeEhTVDlyVVdhamlQaFB6SGkzd3QzekEyZFZwX25CaHRGbjViOWdRWkg1bVB2TDlEajBHdVRzbDBsYzVLdjhZS2xjQklWVUgxTTdnVWxsS2I?oc=5",
-      "date": "2026-12-14T15:13:17+00:00",
+      "title": "Indonesia braces for potential La Niña in second half of 2027",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQamRfUHYxRG5VMWJXUDB3ZWhhMlhZajRfaHlhMHNLVi1vUHowSkpYbTdGaEM1RG9oekh3MXJhTTNXWmIyMkh1a1FWN25RYlRPRUs2QVNWTUEwdHMwSUxPaGZYU1h4WWNkMDZseG8yZHFZckY1Uk93cnJncHp4NUd4eEd6WW9Mdy0tN2ZkTjdIZ1lmenc?oc=5",
+      "date": "2026-12-15T12:42:21+00:00",
       "summary": ""
     },
     {
-      "title": "Meta platforms Facebook, Instagram, WhatsApp, and personal AI agent Muse suffer outage",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUWtFRDdQVW5KdmhPLURINE9oWmRHZGg0RHR1bXdMQl9vX3d6c05vVzZmT3lXckpET0dlcWhIdUh2Vk90RlU3M21uMHBfVm80dlo0bVJYVUtFaDl1bXcwV0hXWlp4UkpvY2dsSW14ZGQ3ME1IVUlpbk41dmFlTlRzbU1YZVZaeWdTZURCUnJLUUJick9HVXNXajdsZldTbjlXaVcwVzgxcTZfZkFfcjBOTA?oc=5",
-      "date": "2026-12-14T12:33:26+00:00",
+      "title": "America only reaches its violent teenagers after someone is dead",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONDJJUUJLNGJ4SGIxRTdTT1pEQzdWSzZINDRuVG1MeUI1ZXEyVlo3dy1qUkhjS1BVYVItTG9sOG1YWC1Vc2picERFdjVBOUZ6STRuQ2pmU05Rd1VES1JxUDBXeUdqOFlITkZNQ0NVb01NNjJ6WmlEcWhIQWptX3FYSTFuSEh5MHdaNjlvUF9MZ1FyYnNlQnJR?oc=5",
+      "date": "2026-12-15T12:12:08+00:00",
       "summary": ""
     },
     {
-      "title": "Bosideng removes Eileen Gu banners on Tmall and Douyin after backlash￼",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPemNrV19JdEFnNXRob19xbjZHNHo2Q1dSTnBueElEaDRocjBvdlJxYnFBMkNnQVBKWHZ1Z1JQNkFudjB5SHBRMFVYU3ZTUmkxNXpVdG0xeWtMd3R0NkNDVmE3TkNMeklfaU5OaGdua1BZRWsyZFE5LVprT2M0amkxbUF1UHh1RHdxY01LS29pVDBkTTc4RnBSeW95RzN4aDEybWg4YlV1ZkQ3UQ?oc=5",
-      "date": "2026-12-11T20:48:29+00:00",
-      "summary": ""
-    },
-    {
-      "title": "15 crew members missing after cargo vessel sinks off northern Iran￼",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeXU3ek1qTzNIYzBVNmtnQ3NjVEE0ZXlRZ0wtUUdBREplUzExbWliRG9CVHEyUWJCNmN2OGdpT1BkM1VGN2Q4TDhuSUlZNm8xTmloLWVNLTNCMnFFZE92dHN3S2d0WE5DdC1hSnZZRUJTLVJ5S25zTUhydHVqVFJ0cWZqQ1dGQ1NUdWYzVUJpamlwZXp0T2MwZU1tb0JaSGpDb3BMa1R3?oc=5",
-      "date": "2026-12-02T17:16:44+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Prosecutors brand Kwong family vampires in closing speech at Abby Choi murder trial",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdFZSV1dZZmd6SFZ6WXRXZENMcFBNOGI2TENna0NsZ1lOVUl2UGpiQnlNWmw1WWpTa012VWZudGtUNDB6MzdiZklVRWI1cks2SE82WllqVzZqeEd1UjVfNzFuanlhbmY5LVVNMXFsT3pITkFpT1RTWWlSZFVUc01uanZzZXE3S3ZqcjJHdV9HcEdfSVR6MEJxZmtuTW95azhTX2dQRlIwbnF0azQxZXlUeQ?oc=5",
-      "date": "2026-11-30T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Businessman Mark Chan Yan-tak declared bankrupt again alongside three family members",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaTBYeU5yblRQOUVUeEo3THBEWkNxSy1kbW95MkRyUWJfU1pQUUtaekRGMU5naHA4NXN0bTlUOTRqRzhsOXFSdnh2YkVWWmJrNGRqZWNmbUZZTUZzLTYxUnZlV21CR1MtYWpsSGg0YmxJYVNsSXpGYnpDOXIxTG9PRmUxczllUlZ6QjhibTY3YVlIbWdYRmRVWWJrVFR0dll4QXFoLTRRWGdpNXFsajg2Y3ZB?oc=5",
-      "date": "2026-11-29T21:38:02+00:00",
-      "summary": ""
-    },
-    {
-      "title": "TVB actress Kelly Cheung apologises and Causeway Bay restaurant destroys 60 plates after dog licks dish",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS092RVBIVzFpNkQyeGoyczZaS19pRjZ4N1JlSVNiUk03TDdqMzREN3Y1X3RfZU5vVTJxMjhsV2x1bnc0YzFET0s5aWNjaDF1RkhfanZiMkszVnh1Q01IV0prQnAwaG40eHJNOXF4MHNJRnJuZmd2U0YzM3M2OWI0Sm9ZTFBNVTk4RThFSTJXWHhGT0ItRHE5UVc4WXEyY1Jzd2tZbFJRN2ZndGdrMC1iSXBxQWtudHF3OGZpWkFYZk5sa3dnOEIyMEZTaw?oc=5",
-      "date": "2026-11-29T21:27:09+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Magnitude 5.0 earthquake rattles Los Angeles and forces Delta plane to abort landing",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUkFMNW9LalppSVM0YTVrT1ZFTWg0dXhpVFh1aXpNcmc1eDNCcXBIekc3UU90MVlaaHJ3azNyVnRha1hhcDg2UnI1VmdfMTdMbXQweXBzN2U5TUpWNUd4QlY5RG1RNzFLX2VyaTdETnFpbGQ4Z1FkS0NlSnhTMkl2X1NoajVWMWRuVmNoUlJYTE9DVlA3c0ZEMmtZRS1yYVJINjhISWdydVpOVjd4Zjl4b1Nn?oc=5",
-      "date": "2026-11-29T08:00:00+00:00",
+      "title": "Abby Choi’s ex-father-in-law lodges High Court appeal against murder conviction",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZUpIaEVxWnZCem5TU1l0S0UtWDRfb29jTHMwSnVzbWg4dmpUWVR0SW5MR25yZ2oxNjdKVnBHWk9uNG12X093WUdXQ3BDMkJnN2M3OEhjOWZnV1pwMlhWRkRzUmc1a2hNUWU4MW8zSGR1NVZ2bGVraEtub2dhd2dCR3ZySUUxSlZZMmYwYXNlQTJ1dVBBTExtNnZnX0N3ZlJkVlBDVVBZcndIQQ?oc=5",
+      "date": "2026-12-15T11:58:30+00:00",
       "summary": ""
     }
   ]
