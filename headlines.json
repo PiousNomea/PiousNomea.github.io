@@ -1,19 +1,55 @@
 {
   "source": "Dimsum Daily",
   "source_url": "https://www.dimsumdaily.hk",
-  "updated": "2026-12-21T05:40:09+00:00",
+  "updated": "2026-12-21T15:19:54+00:00",
   "via": "from_google_news",
   "items": [
     {
+      "title": "Sam Altman spends at least US$30m fortifying Napa Valley compound as doomsday fears grow",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT2pzY2JUTkdlaEdfYnRSVjBUZnZTdi1KVnY1MnRNb0FiS2dYZ0tnR3VfVEhTN3JVSGhlcG5ybDBBNGtlQzBOaUFyeWF2SWJUaGl2ckNHXzV3d0RKSXBlVnBfX21xbmZtZ1dxeE85ZXZyTWRoOGZCVlZzOWltR2kxNzR3M202SWNNb3NpVDNULWI4WEFERjl6VjdvZ3E3a0wyYlpHbGpWTV8xajVzNUF1MjNqdHlpZw?oc=5",
+      "date": "2026-12-21T13:39:59+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Former Google DeepMind researcher Neel Nanda warns of potential \"AI Chernobyl\" after quitting over safety fears",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSC04aGFTUWJES2JsT3N2enVPXzhocjcycVFvWU4zWmZuS3VjVVZXMEtadVl6RHE4NWZldDNETFFWSkhuT3VDSHdCRkdEbndkM0U4MF8yTU1zczVBaWFyQ0pZX2d2STI3WUVURHNQR0tGZkhla1FoWXhEYTlqaTl4RzBQbnRYRWZLOG5sQVk4NU5aSkdDRFRWNFBFaGl4TG44NmNjWWYzMFFKUE9KWC00dTFmelMtajdnZnQzRWd5eEFMN2RUNE5wU3NMWDdlaGlKSjg0?oc=5",
+      "date": "2026-12-21T13:39:58+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Star Cruises’ Star Navigator returns to Keelung after rough seas crack two windows",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTmhNLTFXdlpwSFkydDRwSXJrX081cWRTdVZJa2pvUkZ1UzBsMjJLTEg1VnJQQjBQQlB1UUlZN3VkUmtveVBpa0I3VE03TmtVYl9uS3Q4NGVVZnY0Rkw2Vk5LNXpxUU9iRXNxQVRvU1BzSFdFVVlzVERYM0pZa3Q5cGtPRW5VRVhBMV9hamtKYUE0UkZTMlRpTlV0cWNGTFNiakEyTUNpemNlN1pVNXc?oc=5",
+      "date": "2026-12-21T13:09:55+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Non-ethnic Chinese cyclist rides through red light in Whampoa, knocking down woman and fleeing",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeXJpb2JyNUhJQ1NBSlcyTjdYWDI3cDUxVUxCV0o1Q3lGd0VqNkU1TXhlSVRzMzB3MHBfTmxxM0JQSVdGUjF6SmxDbmdSaHJFQ09ZVVROZmlBc09JR2ZqV19KS044emI1STIwNDlmbjg0MlU4eERqSGpZVGJPZlA2NHJXVjk3RnZvQW5sSXk3VGpLZXdlcE50UnB0VnVwVzBnMkpKdG5vYXFES2tMRU11blgyUzd3cWRWNWMwM3FPRzFyZ2tOWkpXeThB?oc=5",
+      "date": "2026-12-21T12:54:57+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Hong Kong Customs seizes HK$7.63 million in drugs at Hong Kong International Airport and arrests five",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVTZwcE02ZUpYMlI1SzJHcXhGRU16RFNsRzh0TVBDbzFfbUdoakg2bWVleHR2ZGptUDlTSHgwZnF2cnFrZzl5Z2I5bmVxaGQ5LVJuRE44T2traTVReG9ybTRTeVZuX18wdlZWQkJHWHV5NDdqcmxIcjZFZDRWYzEyd1hjLUpVOGpFb2p3RkdyNTdBQVZwVGtNdktrV3NZR29xWDdrc0dtMnZNcTN6aExfRG1aSkdwQlRVczRoMFh0a2hQcG5NYWFZ?oc=5",
+      "date": "2026-12-21T12:19:50+00:00",
+      "summary": ""
+    },
+    {
       "title": "Former Megaspeed CEO Alice Huang resurfaces in Shanghai under exit ban and legal scrutiny",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzRZSGpKZ1cxXzROTW5SWmxzNjFpUVFRbmR4cC1HdU9vOEx3YkhhU2pBdDRTbnJxT1lpY3BySHo2a0hZNUFvN3lackRmTVlZbGpmRjNZTENrTzEwY09GN3pBRlBTRFlBczVJdjhMeVBJN2tUdlNNQjJLcl9qVHJ5bE9JZGZZbVNoSHp0WmYwVGs1a3d3a25jdHNobVlGdk9NVkdTNjFoRnlUZFpuRGJZaEVENlZKeXk1?oc=5",
-      "date": "2026-12-21T01:49:45+00:00",
+      "date": "2026-12-21T09:45:13+00:00",
       "summary": ""
     },
     {
       "title": "Türkiye announces flight tests of F1 hybrid-propelled ballistic missile￼",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ21BbW9BNHpRY0p5NzhPSGFFRURBU2hURFVIRGFDdUxXTFlkbUliN05VZlQteDZsVWVZaXZZc0lWRmdZSWZ1SjhqcnZTUENEQm8xMmxKb0lGVWF2OFZLRzA2SkFZeWprZUxNWGlsQ2c4TWtVUG9oY2xhbG1Uc045NEZySmx0NG8zRGc4eVU3M3d5aV90NUcyNUc2bXotRGNUb0xNWXZKR242QUUx?oc=5",
-      "date": "2026-12-21T00:55:38+00:00",
+      "date": "2026-12-21T08:48:54+00:00",
+      "summary": ""
+    },
+    {
+      "title": "BP International hotel in Tsim Sha Tsui targeted by hackers in ransom demand over guest data",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLXJFU0YwOVdxTmhwQlM3SGtndk5IWnlFbmtKcERINWdaNjl6QkhoeHlVM3RBTkxLczdpYlc2XzhBR25mSklZOVc1X29nSUdxUTZqTVB1a2xaUExCS2szTHgydXNnS2ZPdVdudER2UnFVaHFqQk9xbmRWWGZWVzlubkdzSFc3Vnc4QlVQSlJ1LWJnYnp0dGFSNGF2aGVxS0plb1o4Tjc5U1hDQ1JrNlFNcTFwcndjMUVTeGE5eA?oc=5",
+      "date": "2026-12-20T21:17:42+00:00",
       "summary": ""
     },
     {
@@ -26,42 +62,6 @@
       "title": "Everyone in Hong Kong affected as December cybersecurity breaches surpass 7.5 million",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNXlkRVRXZXRlMlktbXgxVjJYRmswZTFKWmN0Slg4OTdTaURueHhOZkdXYXI0ZmNVVXlENDRtYTRZUTMtM2lBS1hITUxLVnZGdTRrRU94bVA5aGFwRlJuOGxNSXczdG1RU2o5QldHRmoxRXFCQ2xKS0FQWkN6Vk9ZV3BGTjM2bmV4X3FBNzJlSTNrZnotQ3RHemNzOTAyOW5oUFZ3Nk1SY1k0VExlSE1kekZXdw?oc=5",
       "date": "2026-12-20T13:05:32+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Socialite Emily Lam volunteers to scrape plaster and paint walls at Habitat for Humanity HK and Mother's Choice event",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNd2hvQ0UtYjMyd2JxbjlHOVJkeFhzNFhCYkRWNm9zMGM1T2pvc0xlWFAtajAxZU1OMmZncmRMWEQwdFhMT2R2bDQyM0lBZWFpa3F2dUFvdS1xbVU4aE9sVE4tMTBrbnl5cGl5cUQ5Yk5ob01jRFg5REo5aTA4T0wwU29JWUI3SDBuUVRza21NdGRVOVBOem9DeWtqVDBUTHprcmQzUXZHRkNBMFpaZ2FNeXVxZDVBejRqS3pRSnlwTllJVXJ4Q3lwTzE3YW9LV2lubE1EemwzNExzaW1n?oc=5",
-      "date": "2026-12-20T12:50:20+00:00",
-      "summary": ""
-    },
-    {
-      "title": "44 Chinese nationals arrested in Mongyai, northern Myanmar over telecoms scam targeting wealthy victims",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaXN6LUhFazVBbUF6WWVkRGFWUkNhZncyQkRaVjVNWDRzTzJyM3F4TTEtdUJCWFE4TmtaOHBnVUJTRUdVdjFBazB3VmxrRVJzOS0td1hzbUpuaGR0OUNTU24zX3NVLUY1b2FSaEdleHA2UzBaQUJ3aGhnQmRvYjgwcXhkd2JLaXFrWUN0RHU2MUc5Y2ZLMV92cU52V0tscXJnQUF3bnZYYUtDMFZGS1RnbEh3ei1DR1p1c2FQSFRJZWtCT0FudnVjYU9B?oc=5",
-      "date": "2026-12-20T11:39:43+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Heavy snow expected across Kanto region from 20th to 21st December, with up to 5cm forecast in Tokyo's 23 wards",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbmZ4VXFoQU5HYXNNUjkzVG5ZaDE0X1F6b3pDbEt5QkYyS1M2cWl6M2lWVVNrRWNRaDFxUUhZeHljUjJUdWxWMFZsVkZfMzBCWXkzdjBqTm4yc1pYZ01ndkV0Qm42bHFTV1pHN2Z1TVdWSEhZa2UzbGFsVTc1STdtX1pnQmhRdDc0MFpHYmkzTElTeXFqZjh4QzEzWnlELUc0bzVpUEF0by1FTDZLZDItcEk2Q2tPdE5KM0ZiVk5uRm5OQnRveVJaZGtqQkl2Q2ZGcUlB?oc=5",
-      "date": "2026-12-19T23:30:11+00:00",
-      "summary": ""
-    },
-    {
-      "title": "iOS 27.3 brings Siri AI upgrade to Apple Photos to sort up to 1,000 images at once￼",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOGZhdlhXRnF3dDFLVEQxMGtObExMQkJMRml6OVB1Qjl0NzlSWmdGRkdudXFKVWhTZFpoTTBMVXZUNWl1VjhleGFwbjZhSEI4emN5N0tva3NWV2VySVBTTzY0SzdmZnpZQlZlTGNUNEY2ZzJxaGtrZ0VYOXdHQXZZSGlfU3c4RGpPcTd3R0VBUHJWMFJuOWNnR0xIc2NyY1E4LV9SRmE2VndNMXhJeDMxbnVUS0lFdGpIUGc?oc=5",
-      "date": "2026-12-19T23:18:45+00:00",
-      "summary": ""
-    },
-    {
-      "title": "New study suggests the Star of Bethlehem may not have been a real celestial object",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVmwzeFpFcW1RV2FwVGdDVGVEcGdXWWZST21nZlJ4LUdpY1l2emkxQnM5YnJNbm1xdTlhVllybVFlOUFBeEUxQ2NYYVBONDNCS3dNODNVMG5pQXZsQjE3aUpmdFdWUlBaSkxtWk4tcUpEM2FrMWw4SUs4WHEtLVZaUm0xWFRyOHZaWXRwcUVPVlhNTkRvS3lPMnhnVE4tM0FtV0xUc2twRXRrTGZfMGxv?oc=5",
-      "date": "2026-12-19T23:02:42+00:00",
-      "summary": ""
-    },
-    {
-      "title": "El Niño set to dominate US winter weather as forecasters monitor polar vortex into 2027",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM1cyaFBnUDFzc01pa2hWNlVDc0t0RHRhQkJfMU0yWmdSQ21TR1dsTktZY3A3RFR0QUJhektTOF8teVpIUURxMmFPcmFFY0twcTYyWWpSYXNqNUwyTnZWZWF3eWl4amZ3c0prc0RoQW9Fem5IbGJjczJ1QkFQVE1BX2pBV3d4X3p6NWx1eklzQ1R0ZkVhOFRWUDVmaDFPaEpKMW8xUnBrNXU1TE54dlpyc2dhN29Fdw?oc=5",
-      "date": "2026-12-19T22:55:39+00:00",
       "summary": ""
     }
   ]
